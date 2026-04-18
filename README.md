@@ -1,11 +1,11 @@
 # DTR Management System
 
 ![Laravel](https://img.shields.io/badge/Laravel-13.x-red?logo=laravel)
-![Filament](https://img.shields.io/badge/Filament-3.x-blue?logo=filament)
+![Filament](https://img.shields.io/badge/Filament-5.x-blue?logo=filament)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4.x-38bdf8?logo=tailwindcss)
 ![Livewire](https://img.shields.io/badge/Livewire-3.x-4e56e6?logo=livewire)
 
-A modern **Daily Time Record (DTR)** management system built with **Laravel** and **Filament**. Track employee attendance, manage work schedules, and generate accurate reports — all in one place.
+A modern **Daily Time Record (DTR)** management system built with **Laravel** and **Filament**. Track your attendance, manage work schedules, and generate accurate reports — all in one place.
 
 ![Welcome Page](https://via.placeholder.com/800x400?text=Welcome+Page+Preview)
 *Welcome page with auto clock-out reminder announcement*
@@ -14,22 +14,7 @@ A modern **Daily Time Record (DTR)** management system built with **Laravel** an
 
 ## 🚀 Features
 
-### 🔐 Authentication & Access
-- Secure login/register pages powered by Filament
-- Role-based access control (admin/employee)
-- Session management and "remember me" functionality
-
-### ⏱️ Time Tracking
-- Clock in / clock out with automatic timestamps
-- Daily, weekly, and monthly attendance summaries
-- Auto clock-out reminders (new feature)
-
-### 📊 Dashboard & Reporting
-- Overview of today's attendance
-- Charts for hours worked, overtime, and late arrivals
-- Export reports to PDF/Excel
-
-### 📚 Training Management (Module)
+### 📚 Training Management Module
 - Track employee training progress
 - Fields: training name, start/end dates, required hours, completed hours, remaining hours
 - Search and filter by user or training name
@@ -46,8 +31,8 @@ A modern **Daily Time Record (DTR)** management system built with **Laravel** an
 | Layer          | Technology                                                                 |
 |----------------|----------------------------------------------------------------------------|
 | Backend        | Laravel 13.x, PHP 8.4                                                      |
-| Admin Panel    | Filament 3.x (SPA mode with progress bar)                                  |
-| Frontend       | Livewire 3.x, Alpine.js, Tailwind CSS 4.x                                  |
+| Admin Panel    | Filament 5.x (SPA mode with progress bar)                                  |
+| Frontend       | Livewire 4.x, Alpine.js, Tailwind CSS 4.x                                  |
 | Database       | MySQL (or any relational database)                                         |
 | Authentication | Laravel Breeze / Filament's built-in auth                                  |
 | Icons          | Heroicons, Preline UI                                                      |
