@@ -19,11 +19,6 @@ A modern **Daily Time Record (DTR)** management system built with **Laravel** an
 - Fields: training name, start/end dates, required hours, completed hours, remaining hours
 - Search and filter by user or training name
 
-### 🎨 UI/UX
-- Indigo color scheme matching Filament's primary theme
-- Dark mode support
-- Responsive design for mobile and desktop
-
 ---
 
 ## 🛠️ Tech Stack
