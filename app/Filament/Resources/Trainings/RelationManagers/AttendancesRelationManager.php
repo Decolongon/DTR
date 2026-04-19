@@ -14,6 +14,7 @@ use Filament\Actions\DissociateBulkAction;
 use Filament\Actions\EditAction;
 use Filament\Actions\ViewAction;
 use Filament\Forms\Components\DatePicker;
+use Filament\Forms\Components\Hidden;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\TimePicker;
 use Filament\Infolists\Components\TextEntry;
@@ -35,12 +36,12 @@ class AttendancesRelationManager extends RelationManager
     {
         return $schema
             ->components([
-                TextInput::make('user_id')
+                Hidden::make('user_id')
                     ->required()
-                    ->default(fn() => Auth::id())
-                    ->disabled()
-                    ->dehydrated()
-                    ->numeric(),
+                    ->default(fn() => Auth::id()),
+                    // ->disabled()
+                    // ->dehydrated()
+                    // ->numeric(),
                 DatePicker::make('attendance_date')
                     ->required(),
                 TimePicker::make('time_in')
