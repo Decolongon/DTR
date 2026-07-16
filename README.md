@@ -16,13 +16,13 @@ A modern **Daily Time Record (DTR)** management system built with **Laravel** an
 
 **Screenshots:**
 
-![Welcome Page](public/screenshots/welcome.png)
+![Welcome Page](public/images/screenshots/welcome.png)
 *Figure 1: Welcome Page with Auto Clock-Out Reminder Announcement*
 
-![Create Training](public/screenshots/training-create.png)
+![Create Training](public/images/screenshots/training-create.png)
 *Figure 2: Create Training Form – Admin Panel*
 
-![View Training](public/screenshots/training-view.png)
+![View Training](public/images/screenshots/training-view.png)
 *Figure 3: View Training with Attendance Management*
 
 ---
