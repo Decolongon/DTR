@@ -7,17 +7,23 @@
 
 A modern **Daily Time Record (DTR)** management system built with **Laravel** and **Filament**. Track your attendance, manage work schedules, and generate accurate reports — all in one place.
 
-![Welcome Page](https://via.placeholder.com/800x400?text=Welcome+Page+Preview)
-*Welcome page with auto clock-out reminder announcement*
-
----
-
 ## 🚀 Features
 
 ### 📚 Training Management Module
 - Track employee training progress
 - Fields: training name, start/end dates, required hours, completed hours, remaining hours
 - Search and filter by user or training name
+
+**Screenshots:**
+
+![Welcome Page](public/screenshots/welcome.png)
+*Figure 1: Welcome Page with Auto Clock-Out Reminder Announcement*
+
+![Create Training](public/screenshots/training-create.png)
+*Figure 2: Create Training Form – Admin Panel*
+
+![View Training](public/screenshots/training-view.png)
+*Figure 3: View Training with Attendance Management*
 
 ---
 

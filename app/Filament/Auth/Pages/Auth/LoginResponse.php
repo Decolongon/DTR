@@ -13,7 +13,6 @@ class LoginResponse extends BaseLoginResponse
     public function toResponse($request): RedirectResponse | Redirector
     {
 
-        return redirect()->intended()->to(Dashboard::getUrl(panel: 'admin'));
-     
+        return redirect()->route('filament.admin.pages.dashboard');
     }
 }
