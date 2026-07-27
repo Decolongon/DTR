@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     @PwaHead
     <title>{{ config('app.name', 'DTR Management') }}</title>
+    <link rel="icon" href="{{ asset('images/dtr-fav.svg') }}" type="image/svg+xml">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     @livewireStyles
 </head>
@@ -19,7 +20,7 @@
         </div>
     </div>
     <!-- End Hero -->
-    @livewireScripts
+    @livewireScriptsS
     @RegisterServiceWorkerScript
 </body>
 

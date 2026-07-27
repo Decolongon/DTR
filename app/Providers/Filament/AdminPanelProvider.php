@@ -33,6 +33,7 @@ class AdminPanelProvider extends PanelProvider
                 'primary' => Color::Indigo,
             ])
             ->spa()
+            ->favicon(asset('images/dtr-fav.svg'))
             ->sideBarWidth('17rem')
             ->sidebarCollapsibleOnDesktop()
             ->resourceCreatePageRedirect('index')

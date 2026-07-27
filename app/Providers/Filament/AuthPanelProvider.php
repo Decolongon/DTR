@@ -33,6 +33,7 @@ class AuthPanelProvider extends PanelProvider
             ])
             ->registration()
             ->login()
+            ->favicon(asset('images/dtr-fav.svg'))
             ->discoverResources(in: app_path('Filament/Auth/Resources'), for: 'App\Filament\Auth\Resources')
             ->discoverPages(in: app_path('Filament/Auth/Pages'), for: 'App\Filament\Auth\Pages')
             ->pages([
